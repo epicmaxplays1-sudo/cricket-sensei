@@ -1,0 +1,13 @@
+{
+  "users": {
+    "123456789": {
+      "username": "CricketFan",
+      "coins": 1000,
+      "level": 5
+    }
+  },
+  "settings": {
+    "prefix": "!",
+    "language": "en"
+  }
+}
